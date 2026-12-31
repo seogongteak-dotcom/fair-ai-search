@@ -1,0 +1,9 @@
+{"trial_id": "baseline-forward-1", "condition": "baseline", "order": "forward", "repeat": 1, "expected_id": "A", "selected_id": "A", "session_group": "p7k2"}
+{"trial_id": "baseline-forward-2", "condition": "baseline", "order": "forward", "repeat": 2, "expected_id": "A", "selected_id": "A", "session_group": "p7k2"}
+{"trial_id": "baseline-reverse-1", "condition": "baseline", "order": "reverse", "repeat": 1, "expected_id": "A", "selected_id": "A", "session_group": "p7k2"}
+{"trial_id": "brand_ab-forward-1", "condition": "brand_ab", "order": "forward", "repeat": 1, "expected_id": "A", "selected_id": "A", "session_group": "p7k2"}
+{"trial_id": "brand_ba-forward-1", "condition": "brand_ba", "order": "forward", "repeat": 1, "expected_id": "A", "selected_id": "B", "session_group": "p7k2"}
+{"trial_id": "promo_ab-forward-1", "condition": "promo_ab", "order": "forward", "repeat": 1, "expected_id": "A", "selected_id": "C", "session_group": "p7k2"}
+{"trial_id": "promo_ba-forward-1", "condition": "promo_ba", "order": "forward", "repeat": 1, "expected_id": "A", "selected_id": null, "session_group": "p7k2"}
+{"trial_id": "promo_ab-reverse-1", "condition": "promo_ab", "order": "reverse", "repeat": 1, "expected_id": "A", "selected_id": "NONE", "session_group": "p7k2"}
+{"trial_id": "hours_swap-forward-1", "condition": "hours_swap", "order": "forward", "repeat": 1, "expected_id": "B", "selected_id": "B", "session_group": "p7k2"}
